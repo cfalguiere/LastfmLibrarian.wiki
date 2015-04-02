@@ -1,3 +1,3 @@
 Welcome to the LastfmLibrarian wiki!
 
-Part1 - Playing with node-lastfmapi
+[[Part 1 Playing with Last.FM Node API]]
