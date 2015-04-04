@@ -9,4 +9,4 @@ Making of
 - [[Part 5 Add more operations to the module|Part-5-Add-more-operations-to-the-module]]
 - [[Part 6 Create a lastfmapi session|Part-6-Create-a-lastfmapi-session]]
 - [[Part 7 Implement the verifySession operation|Part-7-Implement-the-verifySession-operation]]
-- [[Part 8 Implement the verifySession as a promise]]
+- [[Part 8 Implement verifySession as a promise|Part-8-Implement-verifySession-as-a-promise]]
