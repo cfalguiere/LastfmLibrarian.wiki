@@ -1,5 +1,6 @@
 Welcome to the LastfmLibrarian wiki!
 
 [[Part 1 Playing with LastFM Node API|Part-1---Playing-with-LastFM-Node-API]]
-[[Part 2 Create a module]]
+
+[[Part 2 Create a module|Part-2-Create-a-module]]
 
