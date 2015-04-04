@@ -6,6 +6,14 @@ Install the test tool in the node project. NPM will add Jasmine, the unit test t
 $ npm install jasmine-node --save-dev
 ```
 
+You should now have a directory named jasmine-node in node-modules and a jasmine-node listed in the package.json as follows 
+
+```
+  "devDependencies": {
+    "jasmine-node": "~1.14.5"
+  },
+```
+
 Create the spec directory and write a sample test
 
 ```
