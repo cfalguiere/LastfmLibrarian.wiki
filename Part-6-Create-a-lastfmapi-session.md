@@ -45,6 +45,37 @@ module.exports = {
 };
 ```
 
+Let's write a sample program using the module 
+
+var librarian = require('./index.js');
+
+```
+var appkey = {
+  'api_key' : 'MY_API_KEY', // REPLACE WITH YOUR OWN
+  'secret' : 'MY_API_SECRET' // REPLACE WITH YOUR OWN
+}
+var session = librarian.createSession(appkey);
+console.log( session );
+```
+
+It results in the trace below. 
+
+```
+{ api: 
+   { url: '/2.0',
+     host: 'ws.audioscrobbler.com',
+     format: 'json',
+     secret: 'MY_API_SECRET',
+     api_key: 'MY_API_KEY',
+     useragent: 'lastfm-node' },
+  sessionCredentials: null,
+  album: { lastfm: [Circular] },
+  artist: { lastfm: [Circular] },
+  auth: { lastfm: [Circular] },
+  ...
+  venue: { lastfm: [Circular] } }
+
+
 Create a new spec file and add the test. The test depends on the module. The session initialization returns a JSON document containing the keys, urls and some basic informations. Let's test the format to ensure that the connection is established.
 
 ```
