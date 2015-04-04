@@ -8,14 +8,16 @@ $ npm install jasmine-node --save-dev
 
 Create the spec directory and write a sample test
 
+```
 describe("Dummy", function () {
   it("should always be true", function () {
     expect(true).toBe(true);
   });
 });
+```
 
 Get the path to the jasmine tool and add it as a test script in package.json.
-The path should look like node_modules/.bin/jasmine-node and spec is the name of the directories where you placed the spec test.
+The path should look like *node_modules/.bin/jasmine-node* and *spec* stands for the name of the directory where you placed the spec test.
 
   "scripts": {
     "test": "node_modules/.bin/jasmine-node spec"
