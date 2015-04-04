@@ -53,8 +53,8 @@ describe("Librarian", function () {
   var librarian = require('../index.js');
 
   describe("CreateSession", function () {
-    it("should show the session format", function () {
-      expect( librarian.createSession().api.format ).toBe('json');
+    it("should show the session apikey", function () {
+      expect( librarian.createSession().api.api_key ).toBe('json');
     });    
   });
 });
@@ -63,7 +63,7 @@ describe("Librarian", function () {
 I would like to remove the API key and secret from the module code. These credentials will be passed as parameters instead. The spec is now as below
 
 ```
-    it("should show the session format", function () {
+    it("should show the session apikey", function () {
       var appkey = {
         'api_key' : 'MY_API_KEY', // REPLACE WITH YOUR OWN
         'secret' : 'MY_API_SECRET' // REPLACE WITH YOUR OWN
