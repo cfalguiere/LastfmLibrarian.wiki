@@ -6,3 +6,4 @@ Welcome to the LastfmLibrarian wiki!
 
 [[Part 3 Create a spec test|Part-3-Create-a-spec-test]]
 
+[[Part 4 Create a spec test for the module function]]
