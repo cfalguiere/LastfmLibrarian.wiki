@@ -28,3 +28,4 @@ console.log( librarian.twice('a') );
 
 It should result in "aa"
 
+Use Ctrl-C twice to exit the node shell.
