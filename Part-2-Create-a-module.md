@@ -22,9 +22,11 @@ module.exports.twice = function (s) {
 
 Try to call the module from the node prompt
 
+```
 $ node
 var librarian = require('./index.js');
 console.log( librarian.twice('a') );
+```
 
 It should result in "aa"
 
