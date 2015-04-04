@@ -4,5 +4,5 @@ Welcome to the LastfmLibrarian wiki!
 
 [[Part 2 Create a module|Part-2-Create-a-module]]
 
-[[Part 3 Create a test]]
+[[Part 3 Create a spec test|Part-3-Create-a-spec-test]]
 
