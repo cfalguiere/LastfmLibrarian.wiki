@@ -1,4 +1,5 @@
 **Goal:**
+
 Setup the NPM environment and create a sample node module 
 
 Create a directory for the node module and move to the node project's directory
