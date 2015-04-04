@@ -27,8 +27,10 @@ describe("Dummy", function () {
 Get the path to the jasmine tool and add it as a test script in package.json.
 The path should look like *node_modules/.bin/jasmine-node* and *spec* stands for the name of the directory where you placed the spec test.
 
+```
   "scripts": {
     "test": "node_modules/.bin/jasmine-node spec"
   },
+```
 
 Check whether the tests run by running npm test. It should show "1 test, 1 assertion, 0 failures, 0 skipped" as the last line.
