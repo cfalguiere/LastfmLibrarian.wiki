@@ -1,6 +1,6 @@
 **Goal:** Install the test tool and write a sample test
 
-Install the test tool in the node project
+Install the test tool in the node project. NPM will add Jasmine, the unit test tool, to the node-modules directory and into package.json as a development dependency.
 
 ```
 $ npm install jasmine-node --save-dev
