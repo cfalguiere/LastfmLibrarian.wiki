@@ -1,4 +1,4 @@
 Welcome to the LastfmLibrarian wiki!
 
-[[Part 1 Playing with LastFM Node API]]
+[[link Part 1 Playing with LastFM Node API]]
 
