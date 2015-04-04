@@ -8,3 +8,4 @@ Making of
 - [[Part 4 Create a spec test for the module function|Part-4-Create-a-spec-test-for-the-module-function]]
 - [[Part 5 Add more operations to the module|Part-5-Add-more-operations-to-the-module]]
 - [[Part 6 Create a lastfmapi session|Part-6-Create-a-lastfmapi-session]]
+- [[Part 7 Implement the verifySession operation]]
