@@ -1,13 +1,30 @@
-Goal: Create a node module with the lastfmapi sample code as an operation
+Goal: Setup the NPM environment and create a sample node module 
 
-npm init 
-var PI = Math.PI;
+Create a directory for the node module and move to the node project's directory
 
-module.exports.circumference = function (r) {
-  return 2 * PI * r;
+```
+$ mkdir lastfmlibrarian
+$ cd $_
+```
+Initialize the node project
+
+```
+$ npm init 
+```
+
+Write the module in index.js
+
+```
+module.exports.twice = function (s) {
+  return s + s;
 };
+```
 
-Exemple de code utilisant le module
+Try to call the module from the node prompt
 
-var formula = require('./formula.js');
-console.log( "Circle circumference: " + formula.circumference(10));
+$ node
+var librarian = require('./index.js');
+console.log( librarian.twice('a') );
+
+It should result in "aa"
+
