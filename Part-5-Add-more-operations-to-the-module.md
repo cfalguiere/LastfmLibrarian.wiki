@@ -27,7 +27,7 @@ describe("Librarian", function () {
 });
 ```
 
-There are many ways to write the functions in the module.
+There are many ways to declare multiple functions in the module.
 
 You may add many functions to the module.exports object like below.
 
@@ -40,7 +40,7 @@ module.exports.echo = function (s) {
   return s;
 };
 ```
-Run the test to check whether it still work.
+Run the test to check whether it still works.
 
 ```
 Finished in 0.01 seconds
@@ -60,7 +60,7 @@ module.exports = {
 };
 ```
 
-Finally you may want to insulate the function definition from the export and group all the exports on a map.
+Finally you may want to insulate the function definition from the export and group exports in a map in a more compact way.
 
 ```
 function echo(s) {
@@ -75,4 +75,11 @@ module.exports = {
   twice : twice,
   echo : echo
 };
+```
+
+There should be 3 tests. Try it out !
+
+```
+Finished in 0.007 seconds
+3 tests, 3 assertions, 0 failures, 0 skipped
 ```
