@@ -1,5 +1,6 @@
+Objective: Run the lastfm API sample as a node program
 
-Follow the instructions at https://github.com/maxkueng/node-lastfmapi to install the module.
+Create a directory for you code and follow the instructions at https://github.com/maxkueng/node-lastfmapi to install the lastfmapi module.
 
 This a sample program based on the sample which prints out a track and mimic a scrobble. Scrobble requires the user to be authenticated.
 
