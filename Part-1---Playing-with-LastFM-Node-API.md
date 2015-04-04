@@ -1,4 +1,4 @@
-Objective: Run the lastfm API sample as a node program
+Goal: Run the lastfm API sample as a node program
 
 Create a directory for you code and follow the instructions at https://github.com/maxkueng/node-lastfmapi to install the lastfmapi module.
 
