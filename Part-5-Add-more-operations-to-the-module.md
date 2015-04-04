@@ -58,7 +58,7 @@ module.exports = {
     return s;
   } 
 };
-``
+```
 
 Finally you may want to insulate the function definition from the export and group all the exports on a map.
 
