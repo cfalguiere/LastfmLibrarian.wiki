@@ -1,4 +1,4 @@
-Goal: Turn the Part 1 code into a module
+Goal: Turn the Part 1 code into a module. First step is to implement a createSession operation to store and share the LastfmAPI session.
 
 Add lastfmapi to the project.
 NPM will add lastfmapi to the node-modules directory and into package.json as a runtime dependency.
