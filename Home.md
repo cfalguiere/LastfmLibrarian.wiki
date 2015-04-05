@@ -10,3 +10,4 @@ Making of
 - [[Part 6 Create a lastfmapi session|Part-6-Create-a-lastfmapi-session]]
 - [[Part 7 Implement the verifySession operation|Part-7-Implement-the-verifySession-operation]]
 - [[Part 8 Implement verifySession as a promise|Part-8-Implement-verifySession-as-a-promise]]
+- [[Part 9 Read credentials from a file]]
