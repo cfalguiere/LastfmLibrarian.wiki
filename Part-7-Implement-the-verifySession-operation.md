@@ -91,7 +91,7 @@ module.exports = {
   createSession : createSession,
   verifySession : verifySession
 };
-``
+```
 
 We face a new problem. The verify always fail when the key is valid. The reason is that the Last.fm request is called asynchronously. The test receives verifySession's response before Last.fm replies and the callback function is called. The failure is not detected either. One of the evidence is that the error message is not shown.  
 
