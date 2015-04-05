@@ -80,8 +80,44 @@ Try it out !
 ```
 Finished in 0.016 seconds
 6 tests, 6 assertions, 0 failures, 0 skipped
+
+{ error: 10,
+  message: 'Invalid API key - You must be granted a valid key by last.fm',
+  links: [] }
 ```
 
 It works !
+Wait a minute, the error message shows up after the test are completed. Try and change the api keys and you will notice that the test still pass. It ignores the assertions done when the callback returns. 
 
+Jasmine provides waitsFor and runs to test async functions. The test below fails when expected. waitsFor blocks until done is set to true when the callback returns. And runs suspend the control flow until the previous block is completed.
+
+```
+    it("should succeed", function () {
+      var appkey = {
+        'api_key' : 'WRONG_API_KEY', 
+        'secret' : 'WRONG_API_SECRET' 
+      }
+      var session = librarian.createSession(appkey);
+      expect( session.api.api_key ).toBe(appkey.api_key);
+      expect( session.api.secret ).toBe(appkey.secret);
+      
+      var done = false;
+      var status = true;
+      librarian.verifySession().then(function (res){
+        status = res;
+        done = true;
+      })
+      
+      waitsFor(function() {
+        return done;
+      }, "Timed out", 5000);
+
+      runs(function() {
+        expect( status ).toBe( false );
+      });
+
+    });
+```
+
+Test for the valid key is similar. Replace wrong secret with your own and change the status initialization to false. 
 
