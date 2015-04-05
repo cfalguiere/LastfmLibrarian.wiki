@@ -47,9 +47,9 @@ module.exports = {
 
 Let's write a sample program using the module 
 
+```
 var librarian = require('./index.js');
 
-```
 var appkey = {
   'api_key' : 'MY_API_KEY', // REPLACE WITH YOUR OWN
   'secret' : 'MY_API_SECRET' // REPLACE WITH YOUR OWN
