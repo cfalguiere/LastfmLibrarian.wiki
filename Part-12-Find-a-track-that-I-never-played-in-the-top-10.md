@@ -189,7 +189,72 @@ librarian.findTopTenOfArtist(artistName).then(
   });;
 ```
 
-I did not like to have
+Here is the unit test.
 
+```
+  describe("findAllUserTrackInfos", function () {
+
+    it("should return a  track info for each track of the top ten reponse", function () {
+
+      expect( session ).not.toBeNull();
+
+      var artistName = "Portishead";
+
+      var trackInfos = null;
+      var done = false;
+      librarian.findTopTenOfArtist(artistName).then( 
+          librarian.findAllUserTrackInfos
+      ).then( function (res) {
+        trackInfos = res;
+        done = true;
+      }).catch(function(e) {
+        console.log("Exception while processing artist " + artistName + " track " + trackName );
+        console.log(e);
+        done = true;
+      });;
+      
+      waitsFor(function() {
+        return done;
+      }, "Timed out", 10000);
+
+      runs(function() {
+        expect( trackInfos ).not.toBeNull();
+        expect( trackInfos.length ).toBe( 10 );
+      });
+
+    });
+
+  });
+```
+
+Passing the response as the parameter to findAllUserTrackInfos makes it easier to use. However I would like the function to accept a plain array. Let's transform the function so that it takes either any objet containing a track property or an array of track.
+
+```
+function findAllUserTrackInfos(sometracks) {
+      var tracks = sometracks;
+      if ( sometracks.hasOwnProperty('track') )  { tracks = sometracks.track; } 
+      var userTrackInfos = [];
+      for (i = 0;  i < tracks.length; i++) {
+        var track = tracks[i];
+        userTrackInfos.push(
+          findUserTrackInfo(track.artist.name, track.name)
+        )
+      }
+      return Promise.all(userTrackInfos);
+ }
+```
+
+Now the function accepts two types of parameters and can be called with an array like below 
+
+```
+      var tracks = [ { name: 'Glory Box', artist: { name: 'Portishead' } },  
+                     { name: 'Roads', artist: { name: 'Portishead' } } ];
+      
+      librarian.findAllUserTrackInfos(tracks).then( function (res) {
+        ...
+      }).catch(function(e) {
+        ...
+      });;
+```
 
 
