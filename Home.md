@@ -12,4 +12,4 @@ Making of
 - [[Part 8 Implement verifySession as a promise|Part-8-Implement-verifySession-as-a-promise]]
 - [[Part 9 Read credentials from a file|Part-9-Read-credentials-from-a-file]]
 - [[Part 10 Read the top 10 of an artist|Part-10-Read-the-top-10-of-an-artist]]
-- [[Part 11 Check whether a track has been played]]
+- [[Part 11 Check whether a top track has been played]]
