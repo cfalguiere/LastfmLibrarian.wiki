@@ -286,3 +286,10 @@ The output of this piece of code is
 Glory Box
 ```
 
+This example actually filters out tracks that I played more than 10 times because none of the top ten tracks had playcount 0. Filtering tracks that had never play would rely on another function like 
+
+```
+  var filterNeverPlayed = function (trackInfos) {
+      return trackInfos.filter( function (track) { return track.userplaycount < 1; } );
+  }
+```
