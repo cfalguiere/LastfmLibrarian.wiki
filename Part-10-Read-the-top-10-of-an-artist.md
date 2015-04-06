@@ -87,7 +87,7 @@ You may call the function that way
 
 
 
-What's happend if the artist does not exist ? 
+And what if the artist does not exist ? 
 
 Here is the output when the artist does not exist. It's not an error, Last.fm sends a response that consists in a summary and an empty text.
 
@@ -110,7 +110,7 @@ On the other hand, here is the output when something goes wrong. Last.fm sends a
 
 The LastfmAPI module catches this exception and the promise turn into a reject. Here is a way to deal with the exception management. The ending catch will handle the exception and write out the message to the console. In the example below, the second then would have show OK. As an exception occurred, it will not be executed. 
 
-``
+```
   librarian.findTopTenOfArtist(artistName).then( function (tracks) {
       console.log(tracks);
       return "OK";
