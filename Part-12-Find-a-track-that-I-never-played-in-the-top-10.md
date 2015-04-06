@@ -1,6 +1,6 @@
 Goal : call getTrackInfo for each track of the top 10 of an artist and keep only the track that I never played.
 
-The major problem we have to solve here is to loop over the top ten. The first request will return a promise, and then will spawn a request for each track of the top ten. So How can we be called when everything is completed ?
+The major problem to solve is to loop over the top ten. The first request will return a promise, and then will spawn a request for each track of the top ten. So How can we be called when everything is completed ?
 
 But how does the promise chaining work ? Let's start with a very simple process. The first promise returns a letter as a promise. The .then is passed the onFulfillment function and this function will return another letter. As it is a Value, .then will turn it into a promise that is fulfilled immediatement. The chaining expects each element to return a promise.
 
