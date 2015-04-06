@@ -11,4 +11,4 @@ Making of
 - [[Part 7 Implement the verifySession operation|Part-7-Implement-the-verifySession-operation]]
 - [[Part 8 Implement verifySession as a promise|Part-8-Implement-verifySession-as-a-promise]]
 - [[Part 9 Read credentials from a file|Part-9-Read-credentials-from-a-file]]
-- [[Part 10 Read the top 10 of an artist]]
+- [[Part 10 Read the top 10 of an artist|Part-10-Read-the-top-10-of-an-artist]]
