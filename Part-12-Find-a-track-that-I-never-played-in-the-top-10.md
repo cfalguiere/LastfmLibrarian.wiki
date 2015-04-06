@@ -257,4 +257,32 @@ Now the function accepts two types of parameters and can be called with an array
       });;
 ```
 
+In order to filter the 0 playcounts, a helper function is created. I have also created a log helper to log the name out of the Track object. As they expect an array of tracks, these function can be more more easily in the .then blocks.
+
+```
+  var artistName = "Portishead";
+
+  var filterMoreThan10Plays = function (trackInfos) {
+      return trackInfos.filter( function (track) { return track.userplaycount > 10; } );
+  }
+
+  var logTrackName = function (tracks) {
+      return tracks.map( function (track) { console.log(track.name); } );
+  }
+
+  librarian.findTopTenOfArtist(artistName)
+  .then( librarian.findAllUserTrackInfos )
+  .then( filterMoreThan10Plays )
+  .then( logTrackName )
+  .catch(function(e) {
+    console.log("Exception while processing artist " + artistName );
+    console.log(e);
+  });;
+```
+
+The output of this piece of code is 
+
+```
+Glory Box
+```
 
